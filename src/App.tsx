@@ -21,9 +21,10 @@ function App() {
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#tokenomics">Tokenomics</a>
+            <a href="#rewards">Rewards</a>
             <a href="#roadmap">Roadmap</a>
             <a href="#community">Community</a>
-            <button className="cta-button">Buy Now</button>
+            <button className="cta-button"><a href="https://pump.fun/coin/J7Dx5yPbPD5e5BmrSvJyi4n4XRUR2kWqWYaxaSWdpump">Buy Now!</a></button>
           </div>
         </div>
       </nav>
@@ -36,7 +37,7 @@ function App() {
           </div>
           <div className="hero-text">
             <h1 className="hero-title">
-              <span className="gradient-text">BILLY COIN</span>
+              <span className="gradient-text">$BILLY</span>
             </h1>
             <p className="hero-subtitle">
               A tribute to <strong>Shibetoshi Nakamoto</strong>
@@ -47,8 +48,8 @@ function App() {
               We paid tribute with this coin, and Shibetoshi himself responded with gratitude! 🐕
             </p>
             <div className="hero-buttons">
-              <button className="btn-primary">Buy Billy</button>
-              <button className="btn-secondary">Join Community</button>
+              <button className="btn-primary"> <a href="https://pump.fun/coin/J7Dx5yPbPD5e5BmrSvJyi4n4XRUR2kWqWYaxaSWdpump">Buy Billy</a></button>
+              <button className="btn-secondary"> <a href="https://x.com/i/communities/1993120687393751229">Join Comunnity</a></button>
             </div>
             <div className="contract-address">
               <p className="contract-label">Contract Address:</p>
@@ -162,6 +163,82 @@ function App() {
         </div>
       </section>
 
+      {/* Rewards Section */}
+      <section id="rewards" className="section rewards-section">
+        <div className="container">
+          <h2 className="section-title">🏆 Epic Rewards Program</h2>
+          <p className="section-subtitle">
+            Hold $BILLY tokens and compete for incredible prizes!
+          </p>
+          
+          <div className="rewards-content">
+            <div className="rewards-main-prize">
+              <div className="prize-image-container">
+                <img 
+                  src="/images/honda.png" 
+                  alt="Honda Civic 2016 - Grand Prize" 
+                  className="prize-image"
+                />
+                <div className="prize-badge">GRAND PRIZE</div>
+              </div>
+              
+              <div className="prize-details">
+                <div className="prize-icon">🚗</div>
+                <h3 className="prize-title">2016 Honda Civic</h3>
+                <p className="prize-description">
+                  The ultimate prize awaits! Accumulate enough $BILLY tokens and you could win 
+                  a pristine 2016 Honda Civic. This isn't just a meme coin—it's your chance 
+                  to drive away with a legendary ride!
+                </p>
+                
+                <div className="prize-features">
+                  <div className="prize-feature-item">
+                    <span className="feature-check">✓</span>
+                    <span>Reliable and fuel-efficient</span>
+                  </div>
+                  <div className="prize-feature-item">
+                    <span className="feature-check">✓</span>
+                    <span>Low mileage, excellent condition</span>
+                  </div>
+                  <div className="prize-feature-item">
+                    <span className="feature-check">✓</span>
+                    <span>Fully inspected and ready to drive</span>
+                  </div>
+                </div>
+                
+                <div className="prize-cta">
+                  <p className="prize-cta-text">
+                    <strong>Start stacking $BILLY now!</strong><br />
+                    The more tokens you hold, the better your chances to win this amazing prize.
+                  </p>
+                  <button className="btn-primary">
+                    <a href="https://pump.fun/coin/J7Dx5yPbPD5e5BmrSvJyi4n4XRUR2kWqWYaxaSWdpump">Buy $BILLY</a>
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <div className="rewards-info-grid">
+              <div className="rewards-info-card">
+                <div className="info-icon">📊</div>
+                <h4>How It Works</h4>
+                <p>Hold a certain amount of $BILLY tokens to qualify for the drawing. More tokens = better odds!</p>
+              </div>
+              <div className="rewards-info-card">
+                <div className="info-icon">🎯</div>
+                <h4>Fair & Transparent</h4>
+                <p>All winners are selected through a verifiable, on-chain random selection process.</p>
+              </div>
+              <div className="rewards-info-card">
+                <div className="info-icon">🏅</div>
+                <h4>More Prizes Coming</h4>
+                <p>This is just the beginning! We have more epic rewards planned for our community.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Roadmap Section */}
       <section id="roadmap" className="section roadmap-section">
         <div className="container">
@@ -253,6 +330,7 @@ function App() {
                 <h4>Links</h4>
                 <a href="#about">About</a>
                 <a href="#tokenomics">Tokenomics</a>
+                <a href="#rewards">Rewards</a>
                 <a href="#roadmap">Roadmap</a>
               </div>
               <div className="footer-column">
@@ -269,7 +347,7 @@ function App() {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>© 2024 Billy Coin. Much love, very community, such honor. 🐕</p>
+            <p>© 2025 Billy Coin. Much love, very community, such honor. 🐕</p>
             <p className="disclaimer">
               *Billy Coin is a memecoin. Invest responsibly. Do Only Good Everyday.
             </p>
